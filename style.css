@@ -1,0 +1,80 @@
+body{
+    margin: 0;
+    padding: 0;
+   background: radial-gradient(circle at top, #fdf2ff 0, #e0f2fe 45%, #d1fae5 100%);
+}
+
+.tulip{
+position: relative;
+width: 100px;
+height: 100px;
+margin: 50px auto;
+animation: sway 5s ease;
+
+}
+
+.stem{
+    position: absolute;
+    bottom: -40px;
+    left: 47px;
+    width: 6px;
+    height: 70px;
+    background-color: rgb(1, 87, 1);
+    border-radius: 3px;
+    box-shadow: 0 0 5px black;
+}
+
+.petal{
+    position: absolute;
+    background-color: rgb(4, 59, 4);
+    border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%;
+    transition: all 0.3 ease;
+}
+
+
+.petal.left{
+    width: 40px;
+    height: 70px;
+    left: 10px;
+    top: 0;
+    transform: rotate(-15deg);
+    background-color: red;
+
+    box-shadow: 0 0 5px black;
+    animation: sway 5s ease;
+    
+}
+
+.petal.right{
+    width: 40px;
+    height: 70px;
+    right: 10px;
+    top: 0;
+    transform: rotate(15deg);
+    background-color: red;
+
+box-shadow: 0 0 5px black;
+animation: sway 5s ease;
+
+}
+.petal.center{
+    width: 45px;
+    height: 85px;
+   background-color: red;
+
+   box-shadow: 0 0 5px black;
+   animation: sway 5s ease;
+   
+ 
+    left: 27px;
+    top: -10px;
+   z-index: 2;
+}
+
+   @keyframes sway {
+      0%   { transform: rotate(0deg); }
+      25%  { transform: rotate(-3deg); }
+      50%  { transform: rotate(-2deg); }
+      75%  { transform: rotate(-1deg); }
+      100% { transform: rotate(0deg); }
+    }
